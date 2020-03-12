@@ -3,7 +3,7 @@
 <p align="center">
 <img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1584033400/Logo_proyecto.png" width="900"/>
 </p>
-
+ 
 ***
 
 ### Equipo:
@@ -18,7 +18,11 @@
 
 ***
 <p align="center">
-<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1584035081/utilidades.png" width="400"/>
+</p>
+
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="400"/>
 </p>
 
 ***
