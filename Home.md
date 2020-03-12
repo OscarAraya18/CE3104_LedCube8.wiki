@@ -7,10 +7,11 @@
 ***
 
 ### Equipo:
+* **Hazel Johanna Martínez Loría** - 2018002084 - *Desarrolladora de Hardware* - [HazelMartinez](https://github.com/HazelMartinez)
 * **Oscar Araya Garbanzo** - 2018002998 - *Desarrollador de Software* - [OscarAraya18](https://github.com/OscarAraya18)
 * **Kevin Acevedo Rodríguez** - 2018148661 -  *Desarrollador de Software* - [KeviinAcevedox](https://github.com/KeviinAcevedox)
 * **Saymon Astúa Madrigal** - 2018143188 - *Desarrollador de Software* - [astuaTEC](https://github.com/astuaTEC)
-* **Hazel Johanna Martínez Loría** - 2018002084 - *Desarrolladora de Hardware* - [HazelMartinez](https://github.com/HazelMartinez)
+
 
 ### Responsable Técnico:
 * **Marco Hernández Vázquez** - *Profesor del Curso*
