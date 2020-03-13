@@ -1,4 +1,8 @@
 | Fecha | Cantidad de horas | Integrante(s) | Descripción de la actividad |
 | --- | --- | --- | --- |
+| 10-03-2020 | 1 | Hazel |Compra de componentes |
+| 10-03-2020 | 1 | Hazel |Investigación sobre los primeros pasos para la formación del cubo |
 | 11-03-2020 | 1.5 | Saymon | Investigación sobre el analizador JavaFlex |
+| 11-03-2020 | 1 | Hazel | Preparar los cables para realizar las conexiones entre los leds|
 | 12-03-2020 | 6 | Saymon y Oscar | Inicio de la programación del analizador léxico en Java |
+| 12-03-2020 | 2 | Hazel | Perforación de la tabla para soldar|
