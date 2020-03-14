@@ -7,3 +7,5 @@
 | 12-03-2020 | 6 | Saymon y Oscar | Inicio de la programación del analizador léxico en Java |
 | 12-03-2020 | 2 | Hazel | Perforación de la tabla para soldar|
 | 13-03-2020 | 5 | Oscar| Investigación y prueba de la herramienta ANTLR4|
+| 13-03-2020 | 10 | Oscar y Saymon | Definición de la gramática para operaciones matemáticas y ciclos for |
+| 13-03-2020 | 10 | Kevin | Inicio de la interfaz gráfica en PyQt |
