@@ -6,3 +6,4 @@
 | 11-03-2020 | 0.5 | Hazel | Preparar algunos de los cables para realizar las conexiones entre los leds|
 | 12-03-2020 | 6 | Saymon y Oscar | Inicio de la programación del analizador léxico en Java |
 | 12-03-2020 | 2 | Hazel | Perforación de la tabla para soldar|
+| 13-03-2020 | 5 | Oscar| Investigación y prueba de la herramienta ANTLR4|
