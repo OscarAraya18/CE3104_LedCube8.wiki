@@ -10,3 +10,7 @@
 | 13-03-2020 | 5 | Oscar| Investigación y prueba de la herramienta ANTLR4|
 | 13-03-2020 | 10 | Oscar y Saymon | Definición de la gramática para operaciones matemáticas y ciclos for |
 | 13-03-2020 | 10 | Kevin | Inicio de la interfaz gráfica en PyQt |
+| 14-03-2020 | 4 | Hazel | Soldar la primera matriz y conseguir cautin|
+| 15-03-2020 | 5 | Hazel | Soldar dos matrices más|
+| 16-03-2020 | 1 | Hazel | Realizar un circuito provisional para probar las matrices|
+
