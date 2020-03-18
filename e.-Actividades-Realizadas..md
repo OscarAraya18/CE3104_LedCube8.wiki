@@ -13,4 +13,5 @@
 | 14-03-2020 | 4 | Hazel | Soldar la primera matriz y conseguir cautin|
 | 15-03-2020 | 5 | Hazel | Soldar dos matrices más|
 | 16-03-2020 | 1 | Hazel | Realizar un circuito provisional para probar las matrices|
+| 17-03-2020 | 5 | Saymon |Análisis sintáctico en Python, asignación de variables e indexación|
 
