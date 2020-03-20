@@ -14,4 +14,6 @@
 | 15-03-2020 | 5 | Hazel | Soldar dos matrices más|
 | 16-03-2020 | 1 | Hazel | Realizar un circuito provisional para probar las matrices|
 | 17-03-2020 | 5 | Saymon |Análisis sintáctico en Python, asignación de variables e indexación|
+| 17-03-2020 | 6 | Hazel | Prueba de las matrices creadas y crear tres matrices más|
+| 18-03-2020 | 5 | Hazel | Soldar dos matrices y probarlas, compra de Arduino Mega|
 
