@@ -16,4 +16,7 @@
 | 17-03-2020 | 5 | Saymon |Análisis sintáctico en Python, asignación de variables e indexación|
 | 17-03-2020 | 6 | Hazel | Prueba de las matrices creadas y crear tres matrices más|
 | 18-03-2020 | 5 | Hazel | Soldar dos matrices y probarlas, compra de Arduino Mega|
-
+| 19-03-2020 | 1 | Hazel | Preparación de los componentes que van en la placa|
+| 20-03-2020 | 2 | Hazel | Soldar los pines hembra|
+| 21-03-2020 | 2 | Hazel | Soldar los chips|
+| 22-03-2020 | 2 | Hazel | Soldar los chips|
