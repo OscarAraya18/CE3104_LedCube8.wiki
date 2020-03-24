@@ -19,4 +19,4 @@
 | 19-03-2020 | 1 | Hazel | Preparación de los componentes que van en la placa|
 | 20-03-2020 | 2 | Hazel | Soldar los pines hembra|
 | 21-03-2020 | 2 | Hazel | Soldar los chips|
-| 22-03-2020 | 2 | Hazel | Soldar los chips|
+| 22-03-2020 | 2 | Hazel | Soldar los capacitores, el led, el puerto de alimentación, el boton, las resistencias, el cristal|
