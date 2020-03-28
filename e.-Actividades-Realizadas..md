@@ -22,4 +22,4 @@
 | 22-03-2020 | 2 | Hazel | Soldar los capacitores, el led, el puerto de alimentación, el boton, las resistencias y el cristal|
 | 23-03-2020 | 3 | Hazel | Colocar las matrices en la placa, y preparar los cables de tierra más los que unen los negativos|
 | 24-03-2020 | en proceso | Hazel | Soldar algunos de los cables que unen los negativos|
-
+| 27-03-2020 | 3.5 | Saymon | Detallar la sintaxis de las funciones reservadas|
