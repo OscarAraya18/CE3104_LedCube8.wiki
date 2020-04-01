@@ -24,4 +24,4 @@
 | 24-03-2020 | en proceso | Hazel | Soldar algunos de los cables que unen los negativos|
 | 27-03-2020 | 3.5 | Saymon | Detallar la sintaxis de las funciones reservadas|
 | 30-03-2020 | 2 | Saymon | Análisis sintáctico de matrices|
-| 31-03-2020 | 3.5 | Saymon | Agregar reconocimiento de nuevas funciones reservadas y corrección algunas que ya estaban |
+| 31-03-2020 | 3.5 | Saymon | Agregar reconocimiento de nuevas funciones reservadas y corrección de algunas que ya estaban |
