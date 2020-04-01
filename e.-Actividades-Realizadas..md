@@ -23,3 +23,5 @@
 | 23-03-2020 | 3 | Hazel | Colocar las matrices en la placa, y preparar los cables de tierra más los que unen los negativos|
 | 24-03-2020 | en proceso | Hazel | Soldar algunos de los cables que unen los negativos|
 | 27-03-2020 | 3.5 | Saymon | Detallar la sintaxis de las funciones reservadas|
+| 30-03-2020 | 2 | Saymon | Análisis sintáctico de matrices|
+| 31-03-2020 | 3.5 | Saymon | Agregar reconocimiento de nuevas funciones reservadas y corrección algunas que ya estaban |
