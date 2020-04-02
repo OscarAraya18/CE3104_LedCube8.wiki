@@ -25,3 +25,4 @@
 | 27-03-2020 | 3.5 | Saymon | Detallar la sintaxis de las funciones reservadas|
 | 30-03-2020 | 2 | Saymon | Análisis sintáctico de matrices|
 | 31-03-2020 | 3.5 | Saymon | Agregar reconocimiento de nuevas funciones reservadas y corrección de algunas que ya estaban |
+| 1-04-2020 | 1.5 | Saymon | Verificar funciones realizadas, apuntar y buscar soluciones a algunos problemas |
