@@ -21,8 +21,13 @@
 | 21-03-2020 | 2 | Hazel | Soldar los chips|
 | 22-03-2020 | 2 | Hazel | Soldar los capacitores, el led, el puerto de alimentación, el boton, las resistencias y el cristal|
 | 23-03-2020 | 3 | Hazel | Colocar las matrices en la placa, y preparar los cables de tierra más los que unen los negativos|
-| 24-03-2020 | en proceso | Hazel | Soldar algunos de los cables que unen los negativos|
+| 24-03-2020 | 1 | Hazel | Soldar algunos de los cables que unen los negativos|
+| 25-03-2020 | 2| Hazel | Probar porqué no enciende el cubo y conseguir un multimetro|
 | 27-03-2020 | 3.5 | Saymon | Detallar la sintaxis de las funciones reservadas|
 | 30-03-2020 | 2 | Saymon | Análisis sintáctico de matrices|
-| 31-03-2020 | 3.5 | Saymon | Agregar reconocimiento de nuevas funciones reservadas y corrección de algunas que ya estaban |
+| 31-03-2020 | 3.5 | Saymon | Agregar reconocimiento de nuevas funciones reservadas y corrección de algunas que ya estaban|
 | 1-04-2020 | 1.5 | Saymon | Verificar funciones realizadas, apuntar y buscar soluciones a algunos problemas |
+| 14-04-2020 | 6 | Hazel | Comprar un nuevo boton, desoldar el boton anterior, medir continuidad, reforzar el power socket y uno de los cables que conectan los negativos, estos se pueden desoldar ya que son muy inestables.|
+| 16-04-2020 | 2| Hazel| Investigar como programar nuevas figuras en el micro-controlador|
+| 18-04-2020 | 2| Hazel| Busqueda y compra del FTDI Basic|
+| 21-04-2020 | 2 | Hazel| Reconocer el FTDI|
