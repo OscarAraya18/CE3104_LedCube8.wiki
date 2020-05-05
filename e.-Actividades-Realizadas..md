@@ -31,3 +31,4 @@
 | 16-04-2020 | 2| Hazel| Investigar como programar nuevas figuras en el micro-controlador|
 | 18-04-2020 | 2| Hazel| Busqueda y compra del FTDI Basic|
 | 21-04-2020 | 2 | Hazel| Reconocer el FTDI|
+| 04-05-2020 | 2 | Kevin y Hazel| Reconocer el MCU con el programa del STC-ISP e investigación sobre el programa para la programación de nuevas figuras|
