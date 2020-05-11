@@ -32,3 +32,4 @@
 | 18-04-2020 | 2| Hazel| Busqueda y compra del FTDI Basic|
 | 21-04-2020 | 2 | Hazel| Reconocer el FTDI|
 | 04-05-2020 | 2 | Kevin y Hazel| Reconocer el MCU con el programa del STC-ISP e investigación sobre el programa para la programación de nuevas figuras|
+| 10-05-2020 | 4.5 | Saymon | Se terminó el árbol de parseo, quedó listo para validarlo semánticamente |
